@@ -21,8 +21,5 @@ jobs:
       - name: Install Dependencies
         run: npm install
 
-      - name: Verify Application File
-        run: test -f app.js
-
-      - name: Verify package.json
-        run: test -f package.json
+      - name: Run Application Tests
+        run: npm test
